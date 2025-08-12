@@ -1,0 +1,32 @@
+{
+  "name": "tritechbd-website",
+  "version": "1.0.0",
+  "description": "Modern, professional website for Tritechbd - Bangladesh's leading HVAC-R provider",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "python -m http.server 8000",
+    "serve": "python -m http.server 8000"
+  },
+  "keywords": [
+    "hvac",
+    "air-conditioning",
+    "bangladesh",
+    "tritechbd",
+    "responsive",
+    "modern",
+    "professional"
+  ],
+  "author": "Tritechbd",
+  "license": "Proprietary",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tritechbd/website.git"
+  },
+  "homepage": "https://www.tritechbd.com",
+  "devDependencies": {},
+  "dependencies": {},
+  "engines": {
+    "node": ">=14.0.0"
+  }
+} 
